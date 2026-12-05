@@ -52,7 +52,7 @@ public final class HomeGuiService {
         int size = rows * 9;
         String title = plugin.getConfig().getString("gui.title", "Homes");
         Inventory inventory = Bukkit.createInventory(new Holder(safePage), size,
-                Component.text(title, NamedTextColor.DARK_PURPLE));
+                Component.text(title + " | " + homes.size() + "/" + capacity(player), NamedTextColor.DARK_PURPLE));
 
         ItemStack filler = glowingFiller();
         for (int slot = 0; slot < size; slot++) inventory.setItem(slot, filler.clone());
@@ -80,6 +80,19 @@ public final class HomeGuiService {
         List<String> homes = new ArrayList<>(essentials.getUser(player).getHomes());
         homes.sort(String.CASE_INSENSITIVE_ORDER);
         return homes;
+    }
+
+    public int capacity(Player player) {
+        String[] ranks = {"hestia", "hermes", "demeter", "artemis", "apollo", "ares", "athena", "poseidon", "zeus"};
+        int base = 2;
+        for (int i = 0; i < ranks.length; i++) {
+            if (player.hasPermission("essentials.sethome.multiple." + ranks[i])) base = i + 2;
+        }
+        int extra = 0;
+        for (int n = 5; n >= 1; n--) {
+            if (player.hasPermission("valkyriahomes.extra." + n)) { extra = n; break; }
+        }
+        return Math.min(15, base + extra);
     }
 
     private int rowsFor(int count, boolean paged) {
