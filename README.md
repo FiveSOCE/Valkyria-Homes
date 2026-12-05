@@ -7,7 +7,7 @@
 | **Paper 1.18.2** | 17 | `MiraHomes_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Valkyria-Homes/releases/download/dev-1.18.2/MiraHomes_1.18.2.jar) |
 | **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaHomes_1.21.11-26.3.jar` | [Download modern JAR](https://github.com/FiveSOCE/Valkyria-Homes/releases/download/valkyria-modern-1.21.11-26.3/ValkyriaHomes_1.21.11-26.3.jar) |
 
-**Build status:** Modern build passed ([CI run 47097161412](https://github.com/FiveSOCE/Valkyria-Homes/actions/runs/47097161412)), source `b063c65`. Published JAR SHA-256: `d05b36b80c4a1568cca3f04437dd7c6fe0294482729702be3d0175003caa91fb`. Live integration testing remains outstanding.
+**Build status:** Updated modern release published by [CI run 47575137934](https://github.com/FiveSOCE/Valkyria-Homes/actions/runs/47575137934), source `a92d5cc`. In-game testing remains outstanding.
 
 **Installation:** Back up plugin data, remove older JAR copies and install only the build matching your server. Never install both builds together.
 
