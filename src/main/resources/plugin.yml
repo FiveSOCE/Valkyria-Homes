@@ -21,3 +21,23 @@ permissions:
     default: false
     children:
       mirahomes.use: true
+
+  valkyriahomes.extra.1:
+    description: Grants 1 additional personal home slot above the Olympus rank allowance.
+    default: false
+
+  valkyriahomes.extra.2:
+    description: Grants 2 additional personal home slots above the Olympus rank allowance.
+    default: false
+
+  valkyriahomes.extra.3:
+    description: Grants 3 additional personal home slots above the Olympus rank allowance.
+    default: false
+
+  valkyriahomes.extra.4:
+    description: Grants 4 additional personal home slots above the Olympus rank allowance.
+    default: false
+
+  valkyriahomes.extra.5:
+    description: Grants 5 additional personal home slots above the Olympus rank allowance.
+    default: false
