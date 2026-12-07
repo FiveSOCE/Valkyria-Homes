@@ -16,7 +16,7 @@ public final class HomeCommandBridgeListener implements Listener {
         this.gui = gui;
     }
 
-    @EventHandler(priority = EventPriority.HIGHEST, ignoreCancelled = false)
+    @EventHandler(priority = EventPriority.HIGHEST, ignoreCancelled = true)
     public void onCommand(PlayerCommandPreprocessEvent event) {
         String raw = event.getMessage().trim();
         String normalized = raw.toLowerCase(Locale.ROOT);
