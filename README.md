@@ -7,7 +7,7 @@
 | **Paper 1.18.2** | 17 | `MiraHomes_1.18.2.jar` | [Download 1.18.2 JAR](https://github.com/FiveSOCE/Valkyria-Homes/releases/download/dev-1.18.2/MiraHomes_1.18.2.jar) |
 | **Paper 1.21.11–26.3** | Java 21 baseline; Paper 26.3 requires Java 25 | `ValkyriaHomes_1.21.11-26.3.jar` | [Download modern JAR](https://github.com/FiveSOCE/Valkyria-Homes/releases/download/valkyria-modern-1.21.11-26.3/ValkyriaHomes_1.21.11-26.3.jar) |
 
-**Build status:** Updated modern release published by [CI run 47575137934](https://github.com/FiveSOCE/Valkyria-Homes/actions/runs/47575137934), source `a92d5cc`. In-game testing remains outstanding.
+**Build status:** Source `d3d46e70` passed [CI run 47937000291](https://github.com/FiveSOCE/Valkyria-Homes/actions/runs/47937000291); published asset SHA-256: `ecb711702cffca255fc05ec5cee034d1fce3645bce65183e2d4e175bff2670f6`.
 
 **Installation:** Back up plugin data, remove older JAR copies and install only the build matching your server. Never install both builds together.
 
@@ -65,3 +65,8 @@ New command `/valkyriahomes` retains aliases `mhomes, mhome, mirahomes, vhomes`.
 Clears homes for known Bukkit players through EssentialsX; offline account coverage and durable saves require runtime validation.
 
 Use only on a disposable staging server until full integration testing passes.
+
+
+## Latest modern update
+
+Home command bridge respects already-cancelled command events so combat and other restrictions remain effective.
